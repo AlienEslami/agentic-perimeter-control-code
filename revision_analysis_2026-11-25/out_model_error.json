@@ -1,0 +1,156 @@
+[
+ {
+  "plan": "repair 0.65",
+  "eps": 0.0,
+  "certified": true,
+  "reason": null,
+  "n1_60_bound": 1872.1,
+  "n1_60_sim_worst": 1790.0,
+  "queue_bound": 1973.6,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": 7722.5
+ },
+ {
+  "plan": "repair 0.65",
+  "eps": 0.01,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.4708 h",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 1890.0,
+  "queue_bound": 1229.8,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": null
+ },
+ {
+  "plan": "repair 0.65",
+  "eps": 0.02,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.3583 h",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 2016.9,
+  "queue_bound": 1071.7,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": null
+ },
+ {
+  "plan": "repair 0.65",
+  "eps": 0.03,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.3000 h",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 2189.8,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": null
+ },
+ {
+  "plan": "repair 0.65",
+  "eps": 0.05,
+  "certified": false,
+  "reason": "regional limit at t=0.2333",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 2881.7,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": null
+ },
+ {
+  "plan": "repair 0.65",
+  "eps": 0.075,
+  "certified": false,
+  "reason": "regional limit at t=0.1875",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 6849.7,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": null
+ },
+ {
+  "plan": "repair 0.65",
+  "eps": 0.1,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.1625 h",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 12335.9,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1973.4,
+  "tts_bound": null
+ },
+ {
+  "plan": "backup",
+  "eps": 0.0,
+  "certified": true,
+  "reason": null,
+  "n1_60_bound": 1916.1,
+  "n1_60_sim_worst": 1808.5,
+  "queue_bound": 1630.9,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": 7667.8
+ },
+ {
+  "plan": "backup",
+  "eps": 0.01,
+  "certified": false,
+  "reason": "regional limit at t=0.4625",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 1894.8,
+  "queue_bound": 1080.7,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": null
+ },
+ {
+  "plan": "backup",
+  "eps": 0.02,
+  "certified": false,
+  "reason": "regional limit at t=0.3500",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 1993.9,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": null
+ },
+ {
+  "plan": "backup",
+  "eps": 0.03,
+  "certified": false,
+  "reason": "regional limit at t=0.2917",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 2112.8,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": null
+ },
+ {
+  "plan": "backup",
+  "eps": 0.05,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.2292 h",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 2454.0,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": null
+ },
+ {
+  "plan": "backup",
+  "eps": 0.075,
+  "certified": false,
+  "reason": "regional limit at t=0.1833",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 3517.0,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": null
+ },
+ {
+  "plan": "backup",
+  "eps": 0.1,
+  "certified": false,
+  "reason": "regional limit at t=0.1542",
+  "n1_60_bound": null,
+  "n1_60_sim_worst": 8225.9,
+  "queue_bound": 1062.5,
+  "queue_sim_worst": 1630.7,
+  "tts_bound": null
+ }
+]

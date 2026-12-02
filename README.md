@@ -1,8 +1,12 @@
 # Agentic perimeter control
 
-Research code for **A Formal Guarantee for Trustworthy Agentic Traffic Control: A Multi-region Perimeter Case**, by **Ali Eslami and Jiangbo Yu**.
+Research code for **A Formal Guarantee for Trustworthy Agentic Traffic Control: Certified Supervision of Urban Perimeter Control Plans**, by **Ali Eslami and Jiangbo Yu**.
 
-[Get started](#quick-start) · [Browse the studies](docs/STUDIES.md) · [Reproduction guide](REPRODUCING.md) · [Paper release](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-11-17)
+[Get started](#quick-start) · [Browse the studies](docs/STUDIES.md) · [Reproduction guide](REPRODUCING.md) · [Submission release](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-12-02)
+
+## Submission release: 2 December 2026
+
+Release [`paper-2026-12-02`](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-12-02) accompanies the submitted manuscript. The standalone folder [`revision_analysis_2026-11-25/`](revision_analysis_2026-11-25/) adds the tighter verification check, the tightness and model-parameter-error results in Section 6.4 and Table 5, and the terminal-box analysis in Appendix E. It includes its own inputs, scripts and saved results; the existing study code and records are unchanged. [Reproduce these analyses](REPRODUCING.md#submission-revision-analyses).
 
 ## What the code does
 
@@ -62,6 +66,7 @@ These commands run locally without language-model API calls. The bundled records
 
 | Location | Contents |
 |---|---|
+| [revision_analysis_2026-11-25/](revision_analysis_2026-11-25/) | Standalone revision analyses and saved results for the submitted manuscript |
 | [reproduce.py](reproduce.py) | Entry point for checks, figures and a fresh three-region run |
 | [benchmarks/](benchmarks/) | Study drivers, traffic models, planning and verification code, and protocols |
 | [scripts/](scripts/) | Record preparation, numerical audits and plotting |
@@ -73,10 +78,10 @@ The existing study paths are retained because stored certificates identify their
 
 ## Reproducibility
 
-The manuscript's fixed code snapshot is [release `paper-2026-11-17`](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-11-17). The commands above apply to the current `main` branch, which adds navigation and command-line conveniences around the same numerical code and records. The release contains its own reproduction instructions.
+The submitted manuscript's fixed snapshot is [release `paper-2026-12-02`](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-12-02). It includes the standalone revision analyses and the existing reproduction commands. The [earlier release `paper-2026-11-17`](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-11-17) remains available unchanged.
 
 [REPRODUCTION_MANIFEST.json](REPRODUCTION_MANIFEST.json) records the package hashes. [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) and [PROVENANCE.md](PROVENANCE.md) document the imported research code. The preparation command verifies and restores bundled records without overwriting changed files.
 
-Verification guarantees apply to the specified traffic model and uncertainty bounds. Model-perturbation experiments are identified separately in the study guide. Timing measurements depend on hardware and load.
+Verification guarantees apply to the specified traffic model and uncertainty bounds. The standalone revision includes certification under bounded constant outflow and internal-demand scaling errors. The study guide distinguishes these results from the earlier perturbation experiments outside their certificates. Timing measurements depend on hardware and load.
 
 Saved agent prompts, tool calls and responses are included as experimental evidence. Repeating live agent experiments is optional, requires separate credentials and incurs API charges; see the [agent instructions](REPRODUCING.md#optional-agent-experiments).

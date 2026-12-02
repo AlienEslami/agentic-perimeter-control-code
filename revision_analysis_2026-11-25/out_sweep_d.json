@@ -1,0 +1,146 @@
+[
+ {
+  "plan": "0.65",
+  "d_regional": 25,
+  "d_queue": 10,
+  "certified": true,
+  "reason": null,
+  "n1_60": [
+   1872.1
+  ],
+  "queue": 1973.6,
+  "tts": 7722.5
+ },
+ {
+  "plan": "0.65",
+  "d_regional": 50,
+  "d_queue": 20,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.4917 h",
+  "n1_60": [],
+  "queue": 1269.1,
+  "tts": 4815.0
+ },
+ {
+  "plan": "0.65",
+  "d_regional": 100,
+  "d_queue": 40,
+  "certified": false,
+  "reason": "regional limit at t=0.2542",
+  "n1_60": [],
+  "queue": 1092.5,
+  "tts": 2856.2
+ },
+ {
+  "plan": "0.65",
+  "d_regional": 150,
+  "d_queue": 60,
+  "certified": false,
+  "reason": "regional limit at t=0.1667",
+  "n1_60": [],
+  "queue": 1112.5,
+  "tts": 1979.2
+ },
+ {
+  "plan": "0.65",
+  "d_regional": 200,
+  "d_queue": 80,
+  "certified": false,
+  "reason": "regional limit at t=0.1208",
+  "n1_60": [],
+  "queue": 1132.5,
+  "tts": 1501.1
+ },
+ {
+  "plan": "0.65",
+  "d_regional": 300,
+  "d_queue": 120,
+  "certified": false,
+  "reason": "regional limit at t=0.0750",
+  "n1_60": [],
+  "queue": 1142.5,
+  "tts": 1032.8
+ },
+ {
+  "plan": "0.65",
+  "d_regional": 400,
+  "d_queue": 160,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.0500 h",
+  "n1_60": [],
+  "queue": 990.0,
+  "tts": 647.5
+ },
+ {
+  "plan": "backup",
+  "d_regional": 25,
+  "d_queue": 10,
+  "certified": true,
+  "reason": null,
+  "n1_60": [
+   1916.1
+  ],
+  "queue": 1630.9,
+  "tts": 7667.8
+ },
+ {
+  "plan": "backup",
+  "d_regional": 50,
+  "d_queue": 20,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.4875 h",
+  "n1_60": [],
+  "queue": 1112.1,
+  "tts": 4729.0
+ },
+ {
+  "plan": "backup",
+  "d_regional": 100,
+  "d_queue": 40,
+  "certified": false,
+  "reason": "regional limit at t=0.2458",
+  "n1_60": [],
+  "queue": 1092.5,
+  "tts": 2737.8
+ },
+ {
+  "plan": "backup",
+  "d_regional": 150,
+  "d_queue": 60,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.1625 h",
+  "n1_60": [],
+  "queue": 1112.5,
+  "tts": 1872.8
+ },
+ {
+  "plan": "backup",
+  "d_regional": 200,
+  "d_queue": 80,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.1167 h",
+  "n1_60": [],
+  "queue": 1132.5,
+  "tts": 1392.5
+ },
+ {
+  "plan": "backup",
+  "d_regional": 300,
+  "d_queue": 120,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.0708 h",
+  "n1_60": [],
+  "queue": 1087.5,
+  "tts": 899.7
+ },
+ {
+  "plan": "backup",
+  "d_regional": 400,
+  "d_queue": 160,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.0458 h",
+  "n1_60": [],
+  "queue": 962.5,
+  "tts": 595.3
+ }
+]

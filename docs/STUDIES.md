@@ -4,6 +4,20 @@
 
 This guide connects the traffic questions to their code, settings and saved evidence. Run `python reproduce.py prepare` before opening numerical records locally. Records listed below are restored from [`data/study_records.zip`](../data/); the linked source files and protocols can be read directly on GitHub.
 
+## Submission revision analyses
+
+The submitted manuscript adds the standalone [`revision_analysis_2026-11-25/`](../revision_analysis_2026-11-25/) package. Its inputs and saved results are directly available without unpacking the older record archive.
+
+| Submitted manuscript | Implementation and saved evidence |
+|---|---|
+| Section 6.4 and Table 5: tighter bounds and constant model-parameter error | `final_results.py`, `final_results.json`, `model_error.py`, `out_model_error.json` |
+| Section 6.4: extra simulations and initial-error sensitivity | `soundness.py`, `sweep_d.py`, `split_d.py` and their `out_*.json` files |
+| Appendix C: refined numerical check | `ia.py`, `verify2.py`, `verify3.py`, `model.py`, `model_aug.py` |
+| Appendix E: terminal box and attempted transition | `terminal_box.py`, `out_terminal.json`, `terminal_transition_attempt.py` |
+| Appendix G: unchanged regional-priority proposals | `recheck_grid.py`, `out_recheck_grid.json` |
+
+Paths in this table are relative to the revision folder. [Its guide](../revision_analysis_2026-11-25/README.md) gives the full mapping; [reproduction instructions](../REPRODUCING.md#submission-revision-analyses) preserve the supplied outputs. The terminal-box result does not certify the transition into that box. The earlier studies below retain their original code, settings and evidence.
+
 ## Two-region recovery
 
 **Question:** Can a proposed congestion-recovery plan be modified to respect entry-queue storage and a regional service deadline under uncertainty?
@@ -79,4 +93,4 @@ The stored prompts and responses can be inspected offline. Live calls are option
 | MFD and internal-demand perturbations | [plant sensitivity](../benchmarks/reviewer_strengthening_2026-11-11/plant_sensitivity.py) | Same directory: `plant_sensitivity_protocol.json` and `plant_sensitivity.json` |
 | Connected-ring verification | [network driver](../benchmarks/connected_network_2026-09-11/reproducibility/mfd_multiregion_transfer.py) | Same directory: `results/`, including compressed proof records |
 
-The plant-perturbation study changes model quantities held fixed by the certificates. It measures sensitivity outside the certified model. The recorded checking times are measurements on the reported hardware, not worst-case latency bounds.
+The earlier plant-perturbation study in this table changes model quantities held fixed by its certificates. It measures sensitivity outside that certified model. The separate submission revision also checks bounded constant model-parameter errors, as described above. The recorded checking times are measurements on the reported hardware, not worst-case latency bounds.

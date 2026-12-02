@@ -1,0 +1,79 @@
+[
+ {
+  "plan": "repair 0.65",
+  "d": 50,
+  "split": 2,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.9542 h",
+  "boxes_tried": 1,
+  "sec": 1.7
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 100,
+  "split": 2,
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.3833 h",
+  "boxes_tried": 1,
+  "sec": 0.6
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 100,
+  "split": 3,
+  "certified": false,
+  "reason": "regional limit at t=0.4625",
+  "boxes_tried": 1,
+  "sec": 0.7
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 50,
+  "kind": "sampled",
+  "n1_60_max": 1816.9,
+  "queue_max": 1983.4,
+  "deadline_violations": 0,
+  "queue_violations": 0,
+  "samples": 2000
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 100,
+  "kind": "sampled",
+  "n1_60_max": 1904.4,
+  "queue_max": 2003.4,
+  "deadline_violations": 0,
+  "queue_violations": 130,
+  "samples": 2000
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 200,
+  "kind": "sampled",
+  "n1_60_max": 3168.0,
+  "queue_max": 2043.4,
+  "deadline_violations": 0,
+  "queue_violations": 130,
+  "samples": 2000
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 400,
+  "kind": "sampled",
+  "n1_60_max": 12829.0,
+  "queue_max": 2123.4,
+  "deadline_violations": 236,
+  "queue_violations": 130,
+  "samples": 2000
+ },
+ {
+  "plan": "repair 0.65",
+  "d": 800,
+  "kind": "sampled",
+  "n1_60_max": 12917.6,
+  "queue_max": 2283.4,
+  "deadline_violations": 473,
+  "queue_violations": 130,
+  "samples": 2000
+ }
+]

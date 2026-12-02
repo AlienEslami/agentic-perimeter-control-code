@@ -1,0 +1,128 @@
+{
+ "refined_repair": {
+  "certified": true,
+  "n1_deadline_upper": 1872.1,
+  "queue_upper": 1973.6,
+  "regional_upper": [
+   4608.7,
+   4527.3
+  ],
+  "tts_upper": 7722.5,
+  "min_class_lower": 178.8,
+  "seconds": 1.9
+ },
+ "matched640_repair": {
+  "runs": 640,
+  "final_n1": {
+   "min": 1752.6,
+   "max": 1790.0,
+   "median": 1769.4
+  },
+  "peak_queue": {
+   "min": 940.0,
+   "max": 1973.4,
+   "median": 1363.4
+  },
+  "tts": {
+   "min": 6654.9,
+   "max": 7519.8,
+   "median": 7098.5
+  },
+  "physical_passes": 640,
+  "service_passes": 640,
+  "both": 640
+ },
+ "refined_backup": {
+  "certified": true,
+  "n1_deadline_upper": 1916.1,
+  "queue_upper": 1630.9,
+  "regional_upper": [
+   4543.1,
+   4534.0
+  ],
+  "tts_upper": 7667.8,
+  "min_class_lower": 179.2,
+  "seconds": 1.8
+ },
+ "matched640_backup": {
+  "runs": 640,
+  "final_n1": {
+   "min": 1780.4,
+   "max": 1808.5,
+   "median": 1793.5
+  },
+  "peak_queue": {
+   "min": 940.0,
+   "max": 1630.7,
+   "median": 1035.3
+  },
+  "tts": {
+   "min": 6577.1,
+   "max": 7436.1,
+   "median": 7018.8
+  },
+  "physical_passes": 640,
+  "service_passes": 640,
+  "both": 640
+ },
+ "matched640_proposal": {
+  "runs": 640,
+  "final_n1": {
+   "min": 1750.2,
+   "max": 1877.5,
+   "median": 1798.8
+  },
+  "peak_queue": {
+   "min": 1390.0,
+   "max": 2610.0,
+   "median": 2000.0
+  },
+  "tts": {
+   "min": 7003.5,
+   "max": 7988.4,
+   "median": 7495.1
+  },
+  "physical_passes": 320,
+  "service_passes": 640,
+  "both": 320
+ },
+ "base_check_from_published_certificates": {
+  "repair": {
+   "n1_deadline_upper_veh": 2341.7,
+   "queue_upper_veh": 1973.4,
+   "tts_upper_from_interval_margins_vehh": 8093.5
+  },
+  "backup": {
+   "n1_deadline_upper_veh": 3130.5,
+   "queue_upper_veh": 1630.7,
+   "tts_upper_from_interval_margins_vehh": 8221.8
+  }
+ },
+ "model_error_repair_1pct": {
+  "certified": true,
+  "n1_60": 2499.1,
+  "queue": 1973.6,
+  "tts": 8226.1,
+  "sec": 215.6,
+  "boxes": 64
+ },
+ "model_error_repair_2pct": {
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.9417 h",
+  "piece": [
+   0,
+   0
+  ],
+  "sec": 3.2
+ },
+ "model_error_backup_1pct": {
+  "certified": false,
+  "reason": "self-inclusion failed at t=0.9917 h",
+  "piece": [
+   0,
+   4
+  ],
+  "sec": 17.1
+ },
+ "seconds_total": 241.6
+}

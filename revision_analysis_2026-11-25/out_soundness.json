@@ -1,0 +1,24 @@
+{
+ "0.65": {
+  "certified": true,
+  "n1_60_bound": 1872.1,
+  "n1_60_sim_max": 1790.0,
+  "queue_bound": 1973.6,
+  "queue_sim_max": 1973.4,
+  "tts_bound": 7722.5,
+  "tts_sim_max": 7519.8,
+  "per_minute_bound_violations": 0,
+  "samples": 3000
+ },
+ "backup": {
+  "certified": true,
+  "n1_60_bound": 1916.1,
+  "n1_60_sim_max": 1808.5,
+  "queue_bound": 1630.9,
+  "queue_sim_max": 1630.7,
+  "tts_bound": 7667.8,
+  "tts_sim_max": 7436.1,
+  "per_minute_bound_violations": 0,
+  "samples": 3000
+ }
+}

@@ -2,7 +2,26 @@
 
 [Repository home](README.md) · [Study-to-code guide](docs/STUDIES.md)
 
-Use Python 3.12 and install the root [`requirements.txt`](requirements.txt) in a virtual environment, as shown in the [quick start](README.md#quick-start). Run the commands below from the repository root. The current `main` branch provides the `reproduce.py` entry point; the fixed paper release has the individual commands listed in its own guide.
+Use Python 3.12 and install the root [`requirements.txt`](requirements.txt) in a virtual environment, as shown in the [quick start](README.md#quick-start). Run the commands below from the repository root unless a different working directory is shown. Release `paper-2026-12-02` includes both the existing `reproduce.py` entry point and the standalone revision analyses.
+
+## Submission revision analyses
+
+The supplied [`revision_analysis_2026-11-25/`](revision_analysis_2026-11-25/) folder contains the standalone implementation for Section 6.4, Table 5 and Appendices C, E and G. Its only third-party dependency is NumPy, already included in the root requirements. Its bundled `inputs.json` is sufficient; it does not import or rerun the earlier study code.
+
+The [folder guide](revision_analysis_2026-11-25/README.md) maps every script to its output. To preserve the supplied result files, run the analyses in a fresh copy:
+
+```sh
+python -c "import shutil; shutil.copytree('revision_analysis_2026-11-25', 'reruns/revision-2026-12-02')"
+cd reruns/revision-2026-12-02
+python final_results.py
+python terminal_box.py
+```
+
+`final_results.py` recomputes the refined Table 5 bounds, matched simulations and constant model-parameter-error checks. `terminal_box.py` recomputes the terminal box and the attempted transition from the plan-end set. The box is verified; the reported transition remains inconclusive. These commands overwrite their output JSON files in the copied folder. The copy command refuses an existing destination.
+
+For the supporting studies, run `soundness.py`, `model_error.py`, `sweep_d.py`, `split_d.py` or `recheck_grid.py` from that same copied folder. The optional `terminal_transition_attempt.py` appends further subdivision attempts to `out_terminal.json` after `terminal_box.py`. `extract_inputs.py` is a provenance utility and is not needed for reproduction.
+
+The root `reproduce.py check` verifies the package hashes, including the revision files, and performs the existing study audits. It does not rerun the new numerical analyses. For numerical comparisons, compare results rather than elapsed times, which depend on the machine and load.
 
 ## Choose what to reproduce
 
@@ -95,6 +114,6 @@ Repeating live agent experiments requires separate API credentials and incurs ch
 - Numerical records are bundled in `data/study_records.zip`, with hashes in [`data/records_manifest.json`](data/records_manifest.json). The preparation command restores the original relative paths.
 - Recorded certificates identify exact numerical inputs and source files. Keep the certificate-bound files and `source_snapshots/` unchanged when checking the published records.
 - Use a fresh working copy for modified models, settings or plans, and preserve its new outputs separately from the published evidence.
-- The manuscript's immutable snapshot is [release `paper-2026-11-17`](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-11-17). The live documentation and convenience commands on `main` can develop independently of that release.
+- The submitted manuscript's immutable snapshot is [release `paper-2026-12-02`](https://github.com/AlienEslami/agentic-perimeter-control-code/releases/tag/paper-2026-12-02). The earlier `paper-2026-11-17` snapshot is preserved. The `main` branch can develop independently of either release.
 
 If record preparation reports a mismatch, inspect the named file and keep a copy of any intentional edits before restoring the published version. An offline package audit is expected to fail after published numerical records have been replaced by fresh or modified results.
